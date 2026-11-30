@@ -10,5 +10,5 @@ Additionally, I love learning Philosophy, Psychology, and Computational Linguist
 - 👀 I studied Microbiology, MBA, Supply Chain Management, and AI/ML through Regular College programs. I keep learning through countless computer science programs, including the CS50 series, MIT 6.000 series, W3Schools, Khan Academy, NPTEL/Swayam, YouTube, and plenty of other sources.
 - 👯 Worked for 2 decades in a lot of functional areas such as Logistics, SCM, Data Science and System development in various industries.
 - ⚡Dreaming of architecting and scaffolding a System to run the Universe
-From Keralam.
+- 👋 From Keralam.
 - 📫 https://www.linkedin.com/in/saleesh
