@@ -1,7 +1,6 @@
 ## Hi there 👋
 
-<!--
-👋 Hi, I’m @saleesh, a solo vibe architect.
+👋 I’m @saleesh, a solo vibe architect.
 💞️ I love architecting and building high-grade polyglot software platforms using an old Lenovo T480 by brainstorming with Sonar, Minimax, DeepSeek, Gemini and Claude.
 🔭 Aspiring to become an established Systems Architect as well as a Science and Technology writer (non-fiction & hard Sci-Fi).
 👀 I’m interested in Vibe Coding, System building, Distributed computing, Balanced Ternary Computing, Data Science, and analytics projects.
@@ -13,4 +12,3 @@ Additionally, I love learning Philosophy, Psychology, and Computational Linguist
 ⚡Dreaming of architecting and scaffolding a System to run the Universe
 From Keralam.
 📫 https://www.linkedin.com/in/saleesh
--->
